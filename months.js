@@ -1,4 +1,4 @@
-const MONTH_VERSION='cloud-4cc51e9292e7';
+const MONTH_VERSION='cloud-0abce5aacd69';
 const requestedMonth=new URLSearchParams(location.search).get('month');
 const selectedMonth=/^20\d\d-(0[1-9]|1[0-2])$/.test(requestedMonth||'')?requestedMonth:'2026-10';
 window.IS_NOVEMBER=selectedMonth!=='2026-10';
